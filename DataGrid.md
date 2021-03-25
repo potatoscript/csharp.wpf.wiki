@@ -1,6 +1,7 @@
 ### DataGrid
 
 * [MouseOver on DataGridRow](#MouseOver-on-DataGridRow)
+* Alternating Row Background : `<DataGrid AlternatingRowBackground="Green">`
 
 [home](#DataGrid)
 ### MouseOver-on-DataGridRow
