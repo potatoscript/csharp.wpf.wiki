@@ -1,4 +1,4 @@
-# 🥔💼 **PotatoScript's Guide to Removing Data from JSON** 💼🥔
+# 🥔💼 **Removing Data from JSON** 💼🥔
 
 🍟 **Welcome to PotatoScript!** Today, we’ll learn how to **remove a specific item** (data entry) from our `DataJsonFile.json` in a professional yet simple way!
 
