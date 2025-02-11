@@ -1,4 +1,4 @@
-# 🍠 **Spudtacular Guide to Using SQLite on a Network Share! 🍟🍠**
+# 🍠 **Using SQLite on a Network Share! 🍟🍠**
 
 Hey there, spud lover! 🍠 Let’s dive into getting your **SQLite database** running smooth on a **network share**. No more soggy fries, just crispy potatoes all the way! 🍟💥 Follow along for a guide that’s as crisp and perfect as a baked potato! 🥔
 
